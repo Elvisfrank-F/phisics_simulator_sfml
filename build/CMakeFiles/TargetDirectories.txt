@@ -1,0 +1,3 @@
+/home/exspiravit/clangue/openGL/gravidade/build/CMakeFiles/gravidade.dir
+/home/exspiravit/clangue/openGL/gravidade/build/CMakeFiles/edit_cache.dir
+/home/exspiravit/clangue/openGL/gravidade/build/CMakeFiles/rebuild_cache.dir
